@@ -1,1 +1,1 @@
-Welcome to the J2KB-7th-Subject-CodingTest wiki!
+J2KB-7기 서브젝트 코테준비는미리미리입니다.
